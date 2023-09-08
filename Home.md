@@ -1,3 +1,3 @@
-Welcome to the block_eledia_adminexamdates wiki!
+Welcome to the block_eledia_adminexamdates wiki2!
 
 
