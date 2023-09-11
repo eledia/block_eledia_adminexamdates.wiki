@@ -10,7 +10,7 @@ Alternativ dazu können Sie auch die beiden als ZIP-Datei gepackten Plugincode-O
 Nach der Installation der beiden Plugins auf dem Buchungsystem müssen weitere Einstellungen in den Plugins und auf dem Prüfungssystem vorgenommen werden.
 Bitte erstellen Sie danach in einem Kurs auf dem Buchungsystems eine Instanz vom Block eLeDia E-Klausur Terminverwaltung, sowie eine Instanz der Aktivität eLeDia  E-Klausur Termincheckliste, sowie eine Instanz der Aktivität Datenbank für Problemfälle (verborgen). Wählen Sie die Instanz in den Plugin-Einstallungen aus.
 
-![Buchungskurs](../images/Installation/booking_course.png)
+![Buchungskurs](https://github.com/eledia/block_eledia_adminexamdates/wiki/images/Installation/booking_course.png)
 ![Instanz Checkliste](../images/instance_checklist.png)
 
 Tragen Sie in den Plugin-Einstellungn die E-Mail Adresse des Prüfungsteams und die Nutzer-Ids der Verantwortlichen durch Komma getrennt ein:
